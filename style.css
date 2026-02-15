@@ -1,0 +1,39 @@
+:root {
+    --saylani-green: #a13db8;
+    --saylani-blue: #a80070;
+}
+
+body {
+    background-color: #f1f3f5;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.navbar {
+    background-color: var(--saylani-blue) !important;
+}
+
+.btn-saylani-green {
+    background-color: var(--saylani-green);
+    color: white;
+    border: none;
+}
+
+.btn-saylani-green:hover {
+    background-color: #a13db8;
+    color: white;
+}
+
+.btn-saylani-blue {
+    background-color: var(--saylani-blue);
+    color: white;
+    border: none;
+}
+
+.btn-saylani-blue:hover {
+    background-color: #a13db8;
+    color: white;
+}
+
+.card {
+    border-radius: 12px;
+}
